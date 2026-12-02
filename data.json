@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-fra.json",
   "countries": [
     {
@@ -7,8 +7,8 @@
       "slug": "afghanistan",
       "level": 4,
       "iso2": "AF",
-      "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "25 novembre 2026 14:19 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -40,19 +40,19 @@
       "slug": "algerie",
       "level": 2,
       "iso2": "DZ",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "17 novembre 2026 07:14 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:37 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Editorial change"
+      "updateType": "Regular text update"
     },
     {
       "name": "Allemagne",
       "slug": "allemagne",
       "level": 2,
       "iso2": "DE",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "20 novembre 2026 07:22 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -73,8 +73,8 @@
       "slug": "angola",
       "level": 2,
       "iso2": "AO",
-      "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "30 novembre 2026 05:06 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -118,7 +118,7 @@
       "level": 3,
       "iso2": "SA",
       "recentUpdate": "Section Niveau de risque – Évitez tout voyage dans le quartier financer du roi Abdallah à Riyad",
-      "lastUpdateDate": "23 novembre 2026 16:02 HNE",
+      "lastUpdateDate": "1 décembre 2026 06:51 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": true,
       "updateType": "Regular text update"
@@ -161,8 +161,8 @@
       "slug": "australie",
       "level": 1,
       "iso2": "AU",
-      "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "30 novembre 2026 06:28 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -206,7 +206,7 @@
       "level": 3,
       "iso2": "BH",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "30 octobre 2026 09:35 HAE",
+      "lastUpdateDate": "1 décembre 2026 06:52 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -370,8 +370,8 @@
       "slug": "burundi",
       "level": 3,
       "iso2": "BI",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 03:55 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -393,7 +393,7 @@
       "level": 2,
       "iso2": "BJ",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -403,8 +403,8 @@
       "slug": "cabo-verde",
       "level": 2,
       "iso2": "CV",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 03:56 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -426,7 +426,7 @@
       "level": 2,
       "iso2": "CM",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "lastUpdateDate": "1 décembre 2026 10:44 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -459,7 +459,7 @@
       "level": 1,
       "iso2": "CY",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "29 septembre 2026 14:20 HAE",
+      "lastUpdateDate": "1 décembre 2026 04:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -480,8 +480,8 @@
       "slug": "comores",
       "level": 2,
       "iso2": "KM",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 04:01 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -513,8 +513,8 @@
       "slug": "costa-rica",
       "level": 2,
       "iso2": "CR",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "recentUpdate": "Santé – changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:42 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -524,8 +524,8 @@
       "slug": "croatie",
       "level": 1,
       "iso2": "HR",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "30 novembre 2026 07:52 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 04:03 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -536,7 +536,7 @@
       "level": 3,
       "iso2": "CU",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "12 novembre 2026 12:46 HNE",
+      "lastUpdateDate": "1 décembre 2026 10:04 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -558,29 +558,29 @@
       "level": 2,
       "iso2": "CI",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:16 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Editorial change"
+      "updateType": "Regular text update"
     },
     {
       "name": "Danemark",
       "slug": "danemark",
       "level": 2,
       "iso2": "DK",
-      "recentUpdate": "Section lois et coutumes – mise à jour de l’information sur la couverture du visage dans les lieux publics",
-      "lastUpdateDate": "13 octobre 2026 05:06 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:01 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Djibouti",
       "slug": "djibouti",
       "level": 2,
       "iso2": "DJ",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "14 octobre 2026 09:54 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:16 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -590,33 +590,33 @@
       "slug": "dominique",
       "level": 1,
       "iso2": "DM",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour des coordonnées des missions",
-      "lastUpdateDate": "13 novembre 2026 16:13 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:03 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Espagne",
       "slug": "espagne",
       "level": 2,
       "iso2": "ES",
-      "recentUpdate": "Section Sécurité – retrait de l’information sur les troubles urbains",
-      "lastUpdateDate": "3 novembre 2026 11:05 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 10:13 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Estonie",
       "slug": "estonie",
       "level": 1,
       "iso2": "EE",
-      "recentUpdate": "Section Exigences d’entrée et de sortie – ajout d’information sur les postes frontaliers avec la Russie, retrait d’information sur les véhicules immatriculés au Bélarus ou en Russie",
-      "lastUpdateDate": "27 novembre 2026 10:08 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:10 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Eswatini",
@@ -645,8 +645,8 @@
       "slug": "finlande",
       "level": 1,
       "iso2": "FI",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:13 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -656,11 +656,11 @@
       "slug": "france",
       "level": 2,
       "iso2": "FR",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour des coordonnées des missions",
-      "lastUpdateDate": "25 novembre 2026 12:03 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:14 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Gabon",
@@ -690,10 +690,10 @@
       "level": 2,
       "iso2": "GH",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:14 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Editorial change"
+      "updateType": "Regular text update"
     },
     {
       "name": "Gibraltar",
@@ -744,8 +744,8 @@
       "slug": "guadeloupe",
       "level": 1,
       "iso2": "GP",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "2 novembre 2026 10:02 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:18 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -778,7 +778,7 @@
       "level": 2,
       "iso2": "GN",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:39 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -788,8 +788,8 @@
       "slug": "guinee-equatoriale",
       "level": 2,
       "iso2": "GQ",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:08 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -821,8 +821,8 @@
       "slug": "guyane-francaise",
       "level": 1,
       "iso2": "GF",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "15 octobre 2026 04:18 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:12 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -833,7 +833,7 @@
       "level": 1,
       "iso2": "GE",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "24 septembre 2026 11:19 HAE",
+      "lastUpdateDate": "1 décembre 2026 05:16 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -843,8 +843,8 @@
       "slug": "haiti",
       "level": 4,
       "iso2": "HT",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "30 octobre 2026 07:58 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:19 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -876,8 +876,8 @@
       "slug": "hongrie",
       "level": 1,
       "iso2": "HU",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "10 novembre 2026 07:37 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:20 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -898,8 +898,8 @@
       "slug": "indonesie",
       "level": 2,
       "iso2": "ID",
-      "recentUpdate": "Section Exigences d’entrée et de sortie – mise à jour de l’information sur les visas",
-      "lastUpdateDate": "4 novembre 2026 16:24 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:14 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -921,7 +921,7 @@
       "level": 4,
       "iso2": "IQ",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "6 octobre 2026 09:31 HAE",
+      "lastUpdateDate": "1 décembre 2026 05:24 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -931,19 +931,19 @@
       "slug": "irlande",
       "level": 1,
       "iso2": "IE",
-      "recentUpdate": "Section Sécurité – retrait de l'information sur des mesures de sécurité renforcées lors d'un événement de haut niveau",
-      "lastUpdateDate": "17 novembre 2026 06:57 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:53 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Islande",
       "slug": "islande",
       "level": 1,
       "iso2": "IS",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:22 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -953,33 +953,33 @@
       "slug": "israel-et-palestine",
       "level": 3,
       "iso2": "IL",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "19 novembre 2026 07:09 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:18 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": true,
-      "updateType": "Editorial change"
+      "updateType": "Regular text update"
     },
     {
       "name": "Italie",
       "slug": "italie",
       "level": 2,
       "iso2": "IT",
-      "recentUpdate": "Section Sécurité – ajout d’information sur les manifestations",
-      "lastUpdateDate": "27 octobre 2026 08:30 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:26 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Jamaïque",
       "slug": "jamaique",
       "level": 2,
       "iso2": "JM",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour des coordonnées des missions",
-      "lastUpdateDate": "13 novembre 2026 15:31 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:28 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Japon",
@@ -997,11 +997,11 @@
       "slug": "jordanie",
       "level": 2,
       "iso2": "JO",
-      "recentUpdate": "Section Sécurité – retrait de l’information sur une fusillade dans le gouvernorat de Karak",
-      "lastUpdateDate": "28 octobre 2026 14:48 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:46 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Kazakhstan",
@@ -1019,8 +1019,8 @@
       "slug": "kenya",
       "level": 2,
       "iso2": "KE",
-      "recentUpdate": "Section Exigences d’entrée et de sortie – ajout d’information sur le visa touristique pour l’Afrique de l’Est",
-      "lastUpdateDate": "27 novembre 2026 10:14 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:22 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -1052,8 +1052,8 @@
       "slug": "kosovo",
       "level": 1,
       "iso2": "XK",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:30 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1063,8 +1063,8 @@
       "slug": "koweit",
       "level": 3,
       "iso2": "KW",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "26 octobre 2026 07:56 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:31 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -1074,8 +1074,8 @@
       "slug": "la-reunion",
       "level": 1,
       "iso2": "RE",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:55 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1085,11 +1085,11 @@
       "slug": "laos",
       "level": 2,
       "iso2": "LA",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "15 octobre 2026 04:53 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Lesotho",
@@ -1107,8 +1107,8 @@
       "slug": "lettonie",
       "level": 1,
       "iso2": "LV",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "14 octobre 2026 09:05 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:32 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1118,22 +1118,22 @@
       "slug": "liban",
       "level": 4,
       "iso2": "LB",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour de l’adresse et des coordonnées de l’ambassade du Canada au Liban à Beyrouth",
-      "lastUpdateDate": "19 novembre 2026 09:24 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:59 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Libye",
       "slug": "libye",
       "level": 4,
       "iso2": "LY",
-      "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "6 octobre 2026 09:33 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:23 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
-      "updateType": "Editorial change"
+      "updateType": "Regular text update"
     },
     {
       "name": "Libéria",
@@ -1141,18 +1141,18 @@
       "level": 2,
       "iso2": "LR",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:15 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Editorial change"
+      "updateType": "Regular text update"
     },
     {
       "name": "Liechtenstein",
       "slug": "liechtenstein",
       "level": 1,
       "iso2": "LI",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:36 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1163,7 +1163,7 @@
       "level": 1,
       "iso2": "LT",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "11 novembre 2026 09:26 HNE",
+      "lastUpdateDate": "1 décembre 2026 10:44 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1195,8 +1195,8 @@
       "slug": "macedoine-nord",
       "level": 1,
       "iso2": "MK",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "14 octobre 2026 09:05 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:39 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1206,11 +1206,11 @@
       "slug": "madagascar",
       "level": 2,
       "iso2": "MG",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "13 octobre 2026 10:58 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:24 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Editorial change"
+      "updateType": "Regular text update"
     },
     {
       "name": "Malaisie",
@@ -1228,11 +1228,11 @@
       "slug": "malawi",
       "level": 2,
       "iso2": "MW",
-      "recentUpdate": "Section Sécurité – mise à jour de l’information sur les pénuries de carburant",
-      "lastUpdateDate": "23 novembre 2026 11:27 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Maldives",
@@ -1250,11 +1250,11 @@
       "slug": "mali",
       "level": 4,
       "iso2": "ML",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "9 octobre 2026 10:15 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Malte",
@@ -1404,8 +1404,8 @@
       "slug": "mozambique",
       "level": 2,
       "iso2": "MZ",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "15 octobre 2026 05:06 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:16 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -1426,11 +1426,11 @@
       "slug": "namibie",
       "level": 2,
       "iso2": "NA",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "15 octobre 2026 05:12 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Nauru",
@@ -1459,11 +1459,11 @@
       "slug": "niger",
       "level": 4,
       "iso2": "NE",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "15 octobre 2026 05:46 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Nigéria",
@@ -1471,7 +1471,7 @@
       "level": 3,
       "iso2": "NG",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -1492,8 +1492,8 @@
       "slug": "norvege",
       "level": 1,
       "iso2": "NO",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "19 octobre 2026 07:07 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:43 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1534,21 +1534,21 @@
     {
       "name": "Oman",
       "slug": "oman",
-      "level": 3,
+      "level": 2,
       "iso2": "OM",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
-      "hasRegionalAdvisory": false,
-      "hasAdvisoryWarning": true,
-      "updateType": "Editorial change"
+      "recentUpdate": "Section Niveau de risque – Faites preuve d’une grande prudence en Oman; évitez tout voyage à la frontière avec le Yémen; Section Sécurité – mise à jour de l’information sur les tensions au Moyen-Orient",
+      "lastUpdateDate": "1 décembre 2026 11:40 HNE",
+      "hasRegionalAdvisory": true,
+      "hasAdvisoryWarning": false,
+      "updateType": "National advisory removed"
     },
     {
       "name": "Ouganda",
       "slug": "ouganda",
       "level": 3,
       "iso2": "UG",
-      "recentUpdate": "Section Niveau de risque – prolongation de la date de fin des mesures frontalières canadiennes liées à Ebola pour les voyageurs en provenance de l’Ouganda; Section Exigences d’entrée et de sortie – ajout d’information sur le visa touristique pour l’Afrique de l’Est",
-      "lastUpdateDate": "27 novembre 2026 10:10 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:17 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": true,
       "updateType": "Regular text update"
@@ -1569,11 +1569,11 @@
       "slug": "pakistan",
       "level": 2,
       "iso2": "PK",
-      "recentUpdate": "Section Sécurité – retrait de l’information sur les manifestations",
-      "lastUpdateDate": "19 octobre 2026 11:30 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Palaos",
@@ -1602,11 +1602,11 @@
       "slug": "papouasie-nouvelle-guinee",
       "level": 3,
       "iso2": "PG",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "15 octobre 2026 06:32 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Paraguay",
@@ -1625,7 +1625,7 @@
       "level": 2,
       "iso2": "NL",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "23 novembre 2026 10:44 HNE",
+      "lastUpdateDate": "1 décembre 2026 05:38 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1646,8 +1646,8 @@
       "slug": "pologne",
       "level": 1,
       "iso2": "PL",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "14 octobre 2026 09:05 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:47 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1668,11 +1668,11 @@
       "slug": "porto-rico",
       "level": 1,
       "iso2": "PR",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour des coordonnées des missions",
-      "lastUpdateDate": "13 novembre 2026 15:30 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:50 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Portugal",
@@ -1680,7 +1680,7 @@
       "level": 1,
       "iso2": "PT",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "13 novembre 2026 10:42 HNE",
+      "lastUpdateDate": "1 décembre 2026 05:48 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1701,19 +1701,19 @@
       "slug": "qatar",
       "level": 2,
       "iso2": "QA",
-      "recentUpdate": "Section Niveau de risque – Faites preuve d’une grande prudence au Qatar; Section Sécurité – mise à jour de l’information sur les tensions au Moyen-Orient",
-      "lastUpdateDate": "14 octobre 2026 15:17 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:51 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "National advisory removed"
+      "updateType": "Editorial change"
     },
     {
       "name": "Roumanie",
       "slug": "roumanie",
       "level": 1,
       "iso2": "RO",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "26 octobre 2026 08:14 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:56 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1723,8 +1723,8 @@
       "slug": "royaume-uni",
       "level": 2,
       "iso2": "GB",
-      "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "24 novembre 2026 09:31 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1734,11 +1734,11 @@
       "slug": "russie",
       "level": 4,
       "iso2": "RU",
-      "recentUpdate": "Section Exigences d’entrée et de sortie – mise à jour de l’information sur les postes frontaliers terrestres",
-      "lastUpdateDate": "19 novembre 2026 10:40 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:57 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Rwanda",
@@ -1746,7 +1746,7 @@
       "level": 1,
       "iso2": "RW",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "27 novembre 2026 10:38 HNE",
+      "lastUpdateDate": "1 décembre 2026 05:59 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1757,7 +1757,7 @@
       "level": 4,
       "iso2": "CF",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -1767,8 +1767,8 @@
       "slug": "republique-dominicaine",
       "level": 2,
       "iso2": "DO",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "19 novembre 2026 11:11 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:05 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1778,8 +1778,8 @@
       "slug": "congo-brazzaville",
       "level": 2,
       "iso2": "CG",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:54 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1790,7 +1790,7 @@
       "level": 4,
       "iso2": "CD",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -1800,8 +1800,8 @@
       "slug": "saint-barthelemy",
       "level": 1,
       "iso2": "BL",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:07 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1811,19 +1811,19 @@
       "slug": "saint-kitts-et-nevis",
       "level": 1,
       "iso2": "KN",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour des coordonnées des missions",
-      "lastUpdateDate": "13 novembre 2026 16:17 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:08 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Saint-Marin",
       "slug": "saint-marin",
       "level": 1,
       "iso2": "SM",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:18 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1833,8 +1833,8 @@
       "slug": "saint-martin",
       "level": 1,
       "iso2": "MF",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 04:00 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1844,8 +1844,8 @@
       "slug": "saint-pierre-et-miquelon",
       "level": 1,
       "iso2": "PM",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "2 novembre 2026 10:05 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:11 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1855,22 +1855,22 @@
       "slug": "saint-vincent-et-grenadines",
       "level": 1,
       "iso2": "VC",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour des coordonnées des missions",
-      "lastUpdateDate": "13 novembre 2026 16:22 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:12 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Sainte-Lucie",
       "slug": "sainte-lucie",
       "level": 1,
       "iso2": "LC",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour des coordonnées des missions",
-      "lastUpdateDate": "13 novembre 2026 15:21 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:09 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Salvador",
@@ -1888,11 +1888,11 @@
       "slug": "samoa",
       "level": 1,
       "iso2": "WS",
-      "recentUpdate": "Santé – Conseils de santé aux voyageurs concernant la dengue a été retiré",
-      "lastUpdateDate": "2 novembre 2026 09:42 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:13 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Samoa américaines",
@@ -1910,8 +1910,8 @@
       "slug": "sao-tome-et-principe",
       "level": 1,
       "iso2": "ST",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:19 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1921,19 +1921,19 @@
       "slug": "serbie",
       "level": 1,
       "iso2": "RS",
-      "recentUpdate": "Section Sécurité – retrait de l’information sur les élections législatives",
-      "lastUpdateDate": "30 novembre 2026 10:19 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:21 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Seychelles",
       "slug": "seychelles",
       "level": 1,
       "iso2": "SC",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:22 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1944,18 +1944,18 @@
       "level": 2,
       "iso2": "SL",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:17 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Editorial change"
+      "updateType": "Regular text update"
     },
     {
       "name": "Singapour",
       "slug": "singapour",
       "level": 1,
       "iso2": "SG",
-      "recentUpdate": "Editorial change",
-      "lastUpdateDate": "27 novembre 2026 15:59 HNE",
+      "recentUpdate": "Section Exigences d'entrée et de sortie – mise à jour de l’information sur les visas",
+      "lastUpdateDate": "1 décembre 2026 09:27 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -1965,19 +1965,19 @@
       "slug": "sint-maarten",
       "level": 1,
       "iso2": "SX",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour des coordonnées des missions",
-      "lastUpdateDate": "13 novembre 2026 15:24 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:23 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Slovaquie",
       "slug": "slovaquie",
       "level": 1,
       "iso2": "SK",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "14 octobre 2026 09:05 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:24 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1987,8 +1987,8 @@
       "slug": "slovenie",
       "level": 1,
       "iso2": "SI",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:26 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1998,11 +1998,11 @@
       "slug": "somalie",
       "level": 4,
       "iso2": "SO",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "15 octobre 2026 08:42 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Soudan",
@@ -2010,7 +2010,7 @@
       "level": 4,
       "iso2": "SD",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:32 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -2021,7 +2021,7 @@
       "level": 4,
       "iso2": "SS",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:42 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -2108,11 +2108,11 @@
       "slug": "tanzanie",
       "level": 2,
       "iso2": "TZ",
-      "recentUpdate": "Sécurité – retrait de l’information sur les manifestations",
-      "lastUpdateDate": "30 octobre 2026 10:30 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Taïwan",
@@ -2131,21 +2131,21 @@
       "level": 3,
       "iso2": "TD",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "2 novembre 2026 09:38 HNE",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": true,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Tchéquie",
       "slug": "tchequie",
       "level": 1,
       "iso2": "CZ",
-      "recentUpdate": "Section Sécurité – mise à jour de l’information sur la criminalité",
-      "lastUpdateDate": "25 novembre 2026 11:39 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 04:07 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Thaïlande",
@@ -2174,11 +2174,11 @@
       "slug": "togo",
       "level": 2,
       "iso2": "TG",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "13 octobre 2026 16:08 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Tokelau",
@@ -2262,8 +2262,8 @@
       "slug": "ukraine",
       "level": 4,
       "iso2": "UA",
-      "recentUpdate": "Mise à jour mineure",
-      "lastUpdateDate": "19 novembre 2026 07:13 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 09:19 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -2317,30 +2317,30 @@
       "slug": "yemen",
       "level": 4,
       "iso2": "YE",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "13 octobre 2026 15:16 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Zambie",
       "slug": "zambie",
       "level": 1,
       "iso2": "ZM",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "13 octobre 2026 15:13 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Zimbabwe",
       "slug": "zimbabwe",
       "level": 2,
       "iso2": "ZW",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "13 octobre 2026 15:11 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:18 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -2350,8 +2350,8 @@
       "slug": "egypte",
       "level": 2,
       "iso2": "EG",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour de l’information sur les services d’urgence",
-      "lastUpdateDate": "30 novembre 2026 15:41 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:11 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -2361,11 +2361,11 @@
       "slug": "emirats-arabes-unis",
       "level": 2,
       "iso2": "AE",
-      "recentUpdate": "Section Niveaux de risque – Faites preuve d’une grande prudence aux Emirats arabes unis, évitez tout voyage non essentiel à la base aérienne Al Minhad et ses environs; Sécurité – mise à jour de l’information sur les tensions au Moyen-Orient",
-      "lastUpdateDate": "14 octobre 2026 15:29 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 07:03 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "National advisory removed"
+      "updateType": "Editorial change"
     },
     {
       "name": "Équateur",
@@ -2405,19 +2405,19 @@
       "slug": "ethiopie",
       "level": 3,
       "iso2": "ET",
-      "recentUpdate": "Niveau de risque – mise à jour de l’information",
-      "lastUpdateDate": "29 octobre 2026 15:40 HAE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": true,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Îles Canaries",
       "slug": "iles-canaries",
       "level": 1,
       "iso2": "IC",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 03:58 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -2427,11 +2427,11 @@
       "slug": "caimans-iles",
       "level": 1,
       "iso2": "KY",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour des coordonnées des missions",
-      "lastUpdateDate": "13 novembre 2026 16:24 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 03:59 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Îles Cook",
@@ -2449,8 +2449,8 @@
       "slug": "iles-falkland",
       "level": 1,
       "iso2": "FK",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "24 septembre 2026 08:53 HAE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 05:11 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -2504,11 +2504,11 @@
       "slug": "iles-vierges-americaines",
       "level": 1,
       "iso2": "VI",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour des coordonnées des missions",
-      "lastUpdateDate": "13 novembre 2026 16:13 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "1 décembre 2026 06:32 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     },
     {
       "name": "Îles Vierges britanniques",
