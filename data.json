@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-fra.json",
   "countries": [
     {
@@ -40,8 +40,8 @@
       "slug": "algerie",
       "level": 2,
       "iso2": "DZ",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "1 décembre 2026 15:37 HNE",
+      "recentUpdate": "Santé – Ajout de conseils de santé aux voyageurs concernant la polio",
+      "lastUpdateDate": "2 décembre 2026 07:04 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -95,8 +95,8 @@
       "slug": "antarctique",
       "level": 2,
       "iso2": "AQ",
-      "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "23 novembre 2026 13:35 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "2 décembre 2026 10:33 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -217,7 +217,7 @@
       "level": 2,
       "iso2": "BD",
       "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "26 octobre 2026 14:56 HAE",
+      "lastUpdateDate": "2 décembre 2026 07:03 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -316,7 +316,7 @@
       "level": 2,
       "iso2": "BW",
       "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "14 octobre 2026 08:32 HAE",
+      "lastUpdateDate": "2 décembre 2026 09:04 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -513,8 +513,8 @@
       "slug": "costa-rica",
       "level": 2,
       "iso2": "CR",
-      "recentUpdate": "Santé – changement mineur",
-      "lastUpdateDate": "1 décembre 2026 06:42 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "2 décembre 2026 15:33 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -657,7 +657,7 @@
       "level": 2,
       "iso2": "FR",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "1 décembre 2026 05:14 HNE",
+      "lastUpdateDate": "2 décembre 2026 10:35 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -821,7 +821,7 @@
       "slug": "guyane-francaise",
       "level": 1,
       "iso2": "GF",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "recentUpdate": "Santé – Informations sur la polio supprimées",
       "lastUpdateDate": "1 décembre 2026 15:12 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
@@ -1328,7 +1328,7 @@
       "level": 2,
       "iso2": "MX",
       "recentUpdate": "Changement mineur.",
-      "lastUpdateDate": "18 novembre 2026 16:05 HNE",
+      "lastUpdateDate": "2 décembre 2026 12:02 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1372,7 +1372,7 @@
       "level": 1,
       "iso2": "MN",
       "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "9 octobre 2026 08:52 HAE",
+      "lastUpdateDate": "2 décembre 2026 07:04 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -1591,8 +1591,8 @@
       "slug": "panama",
       "level": 1,
       "iso2": "PA",
-      "recentUpdate": "Section Catastrophes naturelles et climat – mise à jour de l’information sur le tremblement de terre du 9 octobre",
-      "lastUpdateDate": "6 novembre 2026 08:03 HNE",
+      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "lastUpdateDate": "2 décembre 2026 09:14 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -2142,7 +2142,7 @@
       "level": 1,
       "iso2": "CZ",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "1 décembre 2026 04:07 HNE",
+      "lastUpdateDate": "2 décembre 2026 07:05 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -2339,7 +2339,7 @@
       "slug": "zimbabwe",
       "level": 2,
       "iso2": "ZW",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "recentUpdate": "Santé – Informations sur la polio supprimées ",
       "lastUpdateDate": "1 décembre 2026 15:18 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
@@ -2395,7 +2395,7 @@
       "level": 1,
       "iso2": "US",
       "recentUpdate": "Section Lois et coutumes – ajout d’information sur l’encaissement et le dépôt de chèques canadiens",
-      "lastUpdateDate": "27 novembre 2026 15:35 HNE",
+      "lastUpdateDate": "2 décembre 2026 13:37 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
