@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-fra.json",
   "countries": [
     {
@@ -249,8 +249,8 @@
       "slug": "belize",
       "level": 2,
       "iso2": "BZ",
-      "recentUpdate": "Section Sécurité – ajout d’information sur l’état d’urgence",
-      "lastUpdateDate": "4 novembre 2026 07:58 HNE",
+      "recentUpdate": "Section Sécurité – retrait de l’information sur l’état d’urgence",
+      "lastUpdateDate": "3 décembre 2026 11:07 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -392,8 +392,8 @@
       "slug": "benin",
       "level": 2,
       "iso2": "BJ",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "3 décembre 2026 10:46 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -657,7 +657,7 @@
       "level": 2,
       "iso2": "FR",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "2 décembre 2026 10:35 HNE",
+      "lastUpdateDate": "3 décembre 2026 14:33 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -745,7 +745,7 @@
       "level": 1,
       "iso2": "GP",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "1 décembre 2026 05:18 HNE",
+      "lastUpdateDate": "3 décembre 2026 12:30 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -799,11 +799,11 @@
       "slug": "guinee-bissau",
       "level": 2,
       "iso2": "GW",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:39 HNE",
+      "recentUpdate": "Révision approfondie et mise à jour de l'ensemble du contenu",
+      "lastUpdateDate": "3 décembre 2026 15:23 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Editorial change"
+      "updateType": "Full TAA review"
     },
     {
       "name": "Guyana",
@@ -1085,7 +1085,7 @@
       "slug": "laos",
       "level": 2,
       "iso2": "LA",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "recentUpdate": "Santé – changement mineur",
       "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
@@ -1327,11 +1327,11 @@
       "slug": "mexique",
       "level": 2,
       "iso2": "MX",
-      "recentUpdate": "Changement mineur.",
-      "lastUpdateDate": "2 décembre 2026 12:02 HNE",
+      "recentUpdate": "Section Niveau de risque – exclusion de l’avertissement régional pour Nuevo León étendue à la région métropolitaine de Monterrey en entier",
+      "lastUpdateDate": "3 décembre 2026 14:18 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Editorial change"
+      "updateType": "Regional advisory modified"
     },
     {
       "name": "Micronésie (EFM)",
@@ -1922,7 +1922,7 @@
       "level": 1,
       "iso2": "RS",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "1 décembre 2026 06:21 HNE",
+      "lastUpdateDate": "3 décembre 2026 09:05 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -2153,7 +2153,7 @@
       "level": 2,
       "iso2": "TH",
       "recentUpdate": "Section Catastrophes naturelles et climat – ajout d'information sur El Niño",
-      "lastUpdateDate": "13 octobre 2026 16:30 HAE",
+      "lastUpdateDate": "3 décembre 2026 06:35 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -2274,7 +2274,7 @@
       "level": 1,
       "iso2": "UY",
       "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "13 octobre 2026 15:28 HAE",
+      "lastUpdateDate": "3 décembre 2026 09:04 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -2515,11 +2515,11 @@
       "slug": "iles-vierges-britanniques",
       "level": 1,
       "iso2": "VG",
-      "recentUpdate": "Section Besoin d’aide? – mise à jour des coordonnées des missions",
-      "lastUpdateDate": "13 novembre 2026 16:10 HNE",
+      "recentUpdate": "Changement mineur",
+      "lastUpdateDate": "3 décembre 2026 11:18 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Editorial change"
     }
   ]
 }
