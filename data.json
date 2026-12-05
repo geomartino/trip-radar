@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-fra.json",
   "countries": [
     {
@@ -7,7 +7,7 @@
       "slug": "afghanistan",
       "level": 4,
       "iso2": "AF",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "recentUpdate": "Santé – changement mineur",
       "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
@@ -513,7 +513,7 @@
       "slug": "costa-rica",
       "level": 2,
       "iso2": "CR",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "recentUpdate": "Santé – changement mineur",
       "lastUpdateDate": "2 décembre 2026 15:33 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
@@ -855,7 +855,7 @@
       "level": 2,
       "iso2": "HN",
       "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "23 octobre 2026 11:13 HAE",
+      "lastUpdateDate": "4 décembre 2026 10:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -898,11 +898,11 @@
       "slug": "indonesie",
       "level": 2,
       "iso2": "ID",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "1 décembre 2026 15:14 HNE",
+      "recentUpdate": "Section Niveau de risque – mise à jour de l’avertissement régional pour la Papouasie indonésienne; Section Sécurité – mise à jour de l’information sur la Papouasie indonésienne",
+      "lastUpdateDate": "4 décembre 2026 16:33 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Regional advisory modified"
     },
     {
       "name": "Iran",
@@ -1449,7 +1449,7 @@
       "level": 2,
       "iso2": "NI",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "23 novembre 2026 09:44 HNE",
+      "lastUpdateDate": "4 décembre 2026 15:54 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1569,8 +1569,8 @@
       "slug": "pakistan",
       "level": 2,
       "iso2": "PK",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
+      "recentUpdate": "Santé – changement mineur",
+      "lastUpdateDate": "4 décembre 2026 06:38 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
