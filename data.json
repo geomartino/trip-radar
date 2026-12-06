@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-fra.json",
   "countries": [
     {
@@ -766,8 +766,8 @@
       "slug": "guatemala",
       "level": 2,
       "iso2": "GT",
-      "recentUpdate": "Sécurité – ajout d’information sur un état de siège dans les départements de Izabal et de Zacapa",
-      "lastUpdateDate": "15 novembre 2026 13:20 HNE",
+      "recentUpdate": "Section Sécurité – ajout d’information sur une alerte de sécurité américaine",
+      "lastUpdateDate": "5 décembre 2026 17:55 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
