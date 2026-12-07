@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-fra.json",
   "countries": [
     {
@@ -117,8 +117,8 @@
       "slug": "arabie-saoudite",
       "level": 3,
       "iso2": "SA",
-      "recentUpdate": "Section Niveau de risque – Évitez tout voyage dans le quartier financer du roi Abdallah à Riyad",
-      "lastUpdateDate": "1 décembre 2026 06:51 HNE",
+      "recentUpdate": "Section Sécurité – mise à jour de l’information sur la situation sécuritaire",
+      "lastUpdateDate": "6 décembre 2026 13:26 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": true,
       "updateType": "Regular text update"
@@ -2031,8 +2031,8 @@
       "slug": "sri-lanka",
       "level": 2,
       "iso2": "LK",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "2 novembre 2026 09:42 HNE",
+      "recentUpdate": "Catastrophes naturelles et climat – ajout d’information sur des inondations et glissements de terrain",
+      "lastUpdateDate": "6 décembre 2026 11:27 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
