@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "source": "https://data.international.gc.ca/travel-voyage/index-alpha-fra.json",
   "countries": [
     {
@@ -128,11 +128,11 @@
       "slug": "argentine",
       "level": 1,
       "iso2": "AR",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "30 novembre 2026 13:32 HNE",
+      "recentUpdate": "Section Catastrophes naturelles et climat – mise à jour de l’information sur El Niño 2026-2027",
+      "lastUpdateDate": "8 décembre 2026 11:37 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Editorial change"
+      "updateType": "Regular text update"
     },
     {
       "name": "Arménie",
@@ -469,11 +469,11 @@
       "slug": "colombie",
       "level": 2,
       "iso2": "CO",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "2 novembre 2026 10:32 HNE",
+      "recentUpdate": "Section Niveau de risque – évitez tout voyage non essential à la ville de Villavicencio; Section Catastrophes naturelles et climat – retrait de l’information sur le tremblement de terre d’août",
+      "lastUpdateDate": "9 décembre 2026 08:37 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
-      "updateType": "Regular text update"
+      "updateType": "Regional advisory increased"
     },
     {
       "name": "Comores",
@@ -678,8 +678,8 @@
       "slug": "gambie",
       "level": 2,
       "iso2": "GM",
-      "recentUpdate": "Section Sécurité – ajout d’information sur les élections générales",
-      "lastUpdateDate": "25 novembre 2026 13:47 HNE",
+      "recentUpdate": "Section Sécurité – retrait de l’information sur les élections générales",
+      "lastUpdateDate": "9 décembre 2026 10:51 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -689,8 +689,8 @@
       "slug": "ghana",
       "level": 2,
       "iso2": "GH",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "1 décembre 2026 15:14 HNE",
+      "recentUpdate": "Santé – Informations sur la polio supprimées.",
+      "lastUpdateDate": "8 décembre 2026 10:33 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -1129,7 +1129,7 @@
       "slug": "libye",
       "level": 4,
       "iso2": "LY",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "recentUpdate": "Santé – Ajout de conseils de santé aux voyageurs concernant la polio",
       "lastUpdateDate": "1 décembre 2026 15:23 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
@@ -1239,8 +1239,8 @@
       "slug": "maldives",
       "level": 2,
       "iso2": "MV",
-      "recentUpdate": "Section Catastrophes naturelles et climat – ajout d’information sur El Niño",
-      "lastUpdateDate": "9 octobre 2026 06:58 HAE",
+      "recentUpdate": "Section catastrophes naturelles et climat – ajout d’information sur les moussons et cyclone",
+      "lastUpdateDate": "9 décembre 2026 07:18 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -1328,7 +1328,7 @@
       "level": 2,
       "iso2": "MX",
       "recentUpdate": "Section Niveau de risque – exclusion de l’avertissement régional pour Nuevo León étendue à la région métropolitaine de Monterrey en entier",
-      "lastUpdateDate": "3 décembre 2026 14:18 HNE",
+      "lastUpdateDate": "9 décembre 2026 11:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Regional advisory modified"
@@ -1471,10 +1471,10 @@
       "level": 3,
       "iso2": "NG",
       "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
-      "lastUpdateDate": "1 décembre 2026 15:06 HNE",
+      "lastUpdateDate": "8 décembre 2026 14:43 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": true,
-      "updateType": "Editorial change"
+      "updateType": "Regular text update"
     },
     {
       "name": "Niue",
@@ -1680,7 +1680,7 @@
       "level": 1,
       "iso2": "PT",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "1 décembre 2026 05:48 HNE",
+      "lastUpdateDate": "8 décembre 2026 07:05 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1701,11 +1701,11 @@
       "slug": "qatar",
       "level": 2,
       "iso2": "QA",
-      "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "1 décembre 2026 05:51 HNE",
+      "recentUpdate": "Section Exigences d’entrée et de sortie – mise à jour de l’information sur l’assurance maladie; section Santé – ajout d’information sur les médicaments",
+      "lastUpdateDate": "9 décembre 2026 12:23 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
-      "updateType": "Editorial change"
+      "updateType": "Regular text update"
     },
     {
       "name": "Roumanie",
@@ -1735,7 +1735,7 @@
       "level": 4,
       "iso2": "RU",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "1 décembre 2026 05:57 HNE",
+      "lastUpdateDate": "8 décembre 2026 07:05 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": true,
       "updateType": "Editorial change"
@@ -1922,7 +1922,7 @@
       "level": 1,
       "iso2": "RS",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "3 décembre 2026 09:05 HNE",
+      "lastUpdateDate": "8 décembre 2026 10:04 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -1943,7 +1943,7 @@
       "slug": "sierra-leone",
       "level": 2,
       "iso2": "SL",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "recentUpdate": "Santé – Informations sur la polio supprimées ",
       "lastUpdateDate": "1 décembre 2026 15:17 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
@@ -2031,8 +2031,8 @@
       "slug": "sri-lanka",
       "level": 2,
       "iso2": "LK",
-      "recentUpdate": "Catastrophes naturelles et climat – ajout d’information sur des inondations et glissements de terrain",
-      "lastUpdateDate": "6 décembre 2026 11:27 HNE",
+      "recentUpdate": "Section Catastrophes naturelles et climat – mise à jour de l’information sur les inondations et glissements de terrain",
+      "lastUpdateDate": "8 décembre 2026 09:54 HNE",
       "hasRegionalAdvisory": false,
       "hasAdvisoryWarning": false,
       "updateType": "Regular text update"
@@ -2174,7 +2174,7 @@
       "slug": "togo",
       "level": 2,
       "iso2": "TG",
-      "recentUpdate": "La section Santé a été mise à jour - renseignements de santé aux voyageurs (Agence de la santé publique du Canada)",
+      "recentUpdate": "Santé – changement mineur",
       "lastUpdateDate": "1 décembre 2026 15:06 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
@@ -2219,7 +2219,7 @@
       "level": 2,
       "iso2": "TN",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "24 novembre 2026 15:52 HNE",
+      "lastUpdateDate": "9 décembre 2026 06:43 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
@@ -2252,7 +2252,7 @@
       "level": 2,
       "iso2": "TR",
       "recentUpdate": "Changement mineur",
-      "lastUpdateDate": "28 octobre 2026 08:21 HAE",
+      "lastUpdateDate": "8 décembre 2026 07:04 HNE",
       "hasRegionalAdvisory": true,
       "hasAdvisoryWarning": false,
       "updateType": "Editorial change"
